@@ -61,3 +61,6 @@ contract BaseKingOfTheHill {
         return "BaseKingOfTheHill - Become the King by paying more than the current King!";
     }
 }
+
+# KingOfTheHill
+BaseKingOfTheHill.sol
