@@ -32,7 +32,7 @@ contract BaseKingOfTheHill {
         uint256 oldPrice = currentPrice;
         address oldKing = currentKing;
 
-        // 给前任 King 10% 奖励
+        // give last King 10% lotter
         if (oldKing != address(0)) {
             uint256 reward = msg.value * 10 / 100;
             payable(oldKing).transfer(reward);
